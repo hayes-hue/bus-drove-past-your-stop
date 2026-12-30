@@ -7,5 +7,6 @@ const excuseParts = [
 ];
 const excuse = excuseParts.join("");
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", excuse + "\n");
+const outputDir = "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(`${outputDir}/entry.txt`, `${excuse}\n`);
